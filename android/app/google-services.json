@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "246611623493",
+    "project_id": "tradiee-48d26",
+    "storage_bucket": "tradiee-48d26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246611623493:android:713405070af4433be86d2c",
+        "android_client_info": {
+          "package_name": "com.example.calcify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuXSlu7FwSAhKDjv9aExWPLTXO63_yC1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
